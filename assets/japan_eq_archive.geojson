@@ -1,14 +1,54 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1795925912000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1995-01-01&endtime=2026-11-29&minmagnitude=5&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155",
+    "generated": 1796014268000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1995-01-01&endtime=2026-11-30&minmagnitude=5&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.8.4",
-    "count": 5802
+    "count": 5803
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5,
+        "place": "36 km WNW of Naha, Japan",
+        "time": 1795925831625,
+        "updated": 1795996414675,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue97",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ue97&format=geojson",
+        "felt": 2,
+        "cdi": 2.7,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 385,
+        "net": "us",
+        "code": "6000ue97",
+        "ids": ",us6000ue97,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 52,
+        "dmin": 0.967,
+        "rms": 0.85,
+        "gap": 73,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.0 - 36 km WNW of Naha, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.3433,
+          26.3381,
+          38.294
+        ]
+      },
+      "id": "us6000ue97"
+    },
     {
       "type": "Feature",
       "properties": {
@@ -574,8 +614,8 @@
       "properties": {
         "mag": 5.3,
         "place": "Bonin Islands, Japan region",
-        "time": 1792966456041,
-        "updated": 1794980260040,
+        "time": 1792966455971,
+        "updated": 1795990325040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u4we",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u4we&format=geojson",
@@ -590,10 +630,10 @@
         "code": "6000u4we",
         "ids": ",us6000u4we,",
         "sources": ",us,",
-        "types": ",origin,phase-data,",
+        "types": ",moment-tensor,origin,phase-data,",
         "nst": 128,
-        "dmin": 2.35,
-        "rms": 0.59,
+        "dmin": 2.349,
+        "rms": 0.61,
         "gap": 37,
         "magType": "mww",
         "type": "earthquake",
@@ -602,9 +642,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.6832,
-          27.8649,
-          484.121
+          139.682,
+          27.869,
+          483.104
         ]
       },
       "id": "us6000u4we"
