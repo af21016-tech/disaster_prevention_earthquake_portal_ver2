@@ -1,14 +1,54 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1796237615000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1995-01-01&endtime=2026-12-02&minmagnitude=5&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155",
+    "generated": 1796337376000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1995-01-01&endtime=2026-12-03&minmagnitude=5&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.8.4",
-    "count": 5803
+    "count": 5804
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.1,
+        "place": "225 km E of Kuril’sk, Russia",
+        "time": 1796205701758,
+        "updated": 1796206758040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf0v",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uf0v&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 400,
+        "net": "us",
+        "code": "6000uf0v",
+        "ids": ",us6000uf0v,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 126,
+        "dmin": 5.784,
+        "rms": 0.8,
+        "gap": 116,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.1 - 225 km E of Kuril’sk, Russia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.7488,
+          45.3331,
+          35
+        ]
+      },
+      "id": "us6000uf0v"
+    },
     {
       "type": "Feature",
       "properties": {
@@ -293,9 +333,9 @@
       "type": "Feature",
       "properties": {
         "mag": 5,
-        "place": "152 km SE of Kuril’sk, Russia",
-        "time": 1794374788222,
-        "updated": 1794375772040,
+        "place": "164 km SE of Kuril’sk, Russia",
+        "time": 1794374784510,
+        "updated": 1796295329040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000txgv",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000txgv&format=geojson",
@@ -311,20 +351,20 @@
         "ids": ",us7000txgv,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 60,
-        "dmin": 4.902,
-        "rms": 0.9,
-        "gap": 135,
+        "nst": 88,
+        "dmin": 4.954,
+        "rms": 0.65,
+        "gap": 98,
         "magType": "mww",
         "type": "earthquake",
-        "title": "M 5.0 - 152 km SE of Kuril’sk, Russia"
+        "title": "M 5.0 - 164 km SE of Kuril’sk, Russia"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          149.4063,
-          44.3915,
-          30.338
+          149.4757,
+          44.2773,
+          10
         ]
       },
       "id": "us7000txgv"
@@ -373,15 +413,15 @@
       "type": "Feature",
       "properties": {
         "mag": 5.5,
-        "place": "9 km E of Shinshiro, Japan",
-        "time": 1794067475556,
-        "updated": 1794926178429,
+        "place": "10 km E of Shinshiro, Japan",
+        "time": 1794067475901,
+        "updated": 1796325080699,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000twt0",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000twt0&format=geojson",
         "felt": 77,
         "cdi": 5.6,
-        "mmi": 6.332,
+        "mmi": 6.307,
         "alert": "green",
         "status": "reviewed",
         "tsunami": 0,
@@ -392,19 +432,19 @@
         "sources": ",us,",
         "types": ",dyfi,ground-failure,impact-text,losspager,moment-tensor,origin,phase-data,shakemap,",
         "nst": 256,
-        "dmin": 0.654,
-        "rms": 0.6,
+        "dmin": 0.653,
+        "rms": 0.63,
         "gap": 31,
         "magType": "mww",
         "type": "earthquake",
-        "title": "M 5.5 - 9 km E of Shinshiro, Japan"
+        "title": "M 5.5 - 10 km E of Shinshiro, Japan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          137.6091,
-          34.8997,
-          39.53
+          137.6103,
+          34.902,
+          42.904
         ]
       },
       "id": "us7000twt0"
@@ -453,9 +493,9 @@
       "type": "Feature",
       "properties": {
         "mag": 6.1,
-        "place": "144 km SE of Hasaki, Japan",
-        "time": 1793961567869,
-        "updated": 1794186849255,
+        "place": "150 km SE of Hasaki, Japan",
+        "time": 1793961568051,
+        "updated": 1796308122633,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000twg9",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000twg9&format=geojson",
@@ -471,19 +511,19 @@
         "ids": ",us7000twg9,usauto7000twg9,atto2tlr,",
         "sources": ",us,usauto,at,",
         "types": ",dyfi,internal-moment-tensor,internal-origin,losspager,moment-tensor,origin,phase-data,shakemap,",
-        "nst": 134,
-        "dmin": 3.545,
-        "rms": 0.76,
-        "gap": 32,
+        "nst": 330,
+        "dmin": 1.592,
+        "rms": 0.62,
+        "gap": 14,
         "magType": "mww",
         "type": "earthquake",
-        "title": "M 6.1 - 144 km SE of Hasaki, Japan"
+        "title": "M 6.1 - 150 km SE of Hasaki, Japan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          142.1175,
-          34.9677,
+          142.2111,
+          34.979,
           29
         ]
       },
