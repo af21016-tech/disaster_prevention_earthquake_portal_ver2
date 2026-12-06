@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1796446657000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1995-01-01&endtime=2026-12-05&minmagnitude=5&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155",
+    "generated": 1796531881000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1995-01-01&endtime=2026-12-06&minmagnitude=5&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.8.4",
@@ -213,9 +213,9 @@
       "type": "Feature",
       "properties": {
         "mag": 5.3,
-        "place": "4 km N of Tsunagi, Japan",
-        "time": 1795022543428,
-        "updated": 1795289602134,
+        "place": "7 km NNW of Tsunagi, Japan",
+        "time": 1795022543486,
+        "updated": 1796514421040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tz1n",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000tz1n&format=geojson",
@@ -231,19 +231,19 @@
         "ids": ",us7000tz1n,",
         "sources": ",us,",
         "types": ",dyfi,impact-text,moment-tensor,origin,phase-data,",
-        "nst": 157,
-        "dmin": 0.769,
-        "rms": 0.62,
+        "nst": 164,
+        "dmin": 0.787,
+        "rms": 0.66,
         "gap": 74,
         "magType": "mww",
         "type": "earthquake",
-        "title": "M 5.3 - 4 km N of Tsunagi, Japan"
+        "title": "M 5.3 - 7 km NNW of Tsunagi, Japan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          130.4667,
-          32.2798,
+          130.4377,
+          32.2985,
           10
         ]
       },
