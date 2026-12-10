@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1796804309000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1995-01-01&endtime=2026-12-09&minmagnitude=5&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155",
+    "generated": 1796903466000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1995-01-01&endtime=2026-12-10&minmagnitude=5&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.9.0",
@@ -413,15 +413,15 @@
       "type": "Feature",
       "properties": {
         "mag": 5.5,
-        "place": "10 km E of Shinshiro, Japan",
-        "time": 1794067475901,
-        "updated": 1796755308032,
+        "place": "7 km E of Shinshiro, Japan",
+        "time": 1794067475609,
+        "updated": 1796827946107,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000twt0",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000twt0&format=geojson",
         "felt": 77,
         "cdi": 5.6,
-        "mmi": 6.307,
+        "mmi": 6.313,
         "alert": "green",
         "status": "reviewed",
         "tsunami": 0,
@@ -432,19 +432,19 @@
         "sources": ",us,",
         "types": ",dyfi,ground-failure,impact-text,losspager,moment-tensor,origin,phase-data,shakemap,",
         "nst": 256,
-        "dmin": 0.653,
-        "rms": 0.63,
+        "dmin": 0.634,
+        "rms": 0.61,
         "gap": 31,
         "magType": "mww",
         "type": "earthquake",
-        "title": "M 5.5 - 10 km E of Shinshiro, Japan"
+        "title": "M 5.5 - 7 km E of Shinshiro, Japan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          137.6103,
-          34.902,
-          42.904
+          137.5811,
+          34.9042,
+          40.315
         ]
       },
       "id": "us7000twt0"
@@ -933,15 +933,15 @@
       "type": "Feature",
       "properties": {
         "mag": 5.8,
-        "place": "275 km SSW of Severo-Kuril’sk, Russia",
-        "time": 1791305301856,
-        "updated": 1796067866546,
+        "place": "262 km SSW of Severo-Kuril’sk, Russia",
+        "time": 1791305302323,
+        "updated": 1796827099478,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u0hy",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u0hy&format=geojson",
         "felt": null,
         "cdi": null,
-        "mmi": 3.608,
+        "mmi": 3.706,
         "alert": "green",
         "status": "reviewed",
         "tsunami": 0,
@@ -952,18 +952,18 @@
         "sources": ",usauto,us,",
         "types": ",internal-moment-tensor,losspager,moment-tensor,origin,phase-data,shakemap,",
         "nst": 318,
-        "dmin": 5.105,
-        "rms": 0.51,
+        "dmin": 4.985,
+        "rms": 0.67,
         "gap": 24,
         "magType": "mww",
         "type": "earthquake",
-        "title": "M 5.8 - 275 km SSW of Severo-Kuril’sk, Russia"
+        "title": "M 5.8 - 262 km SSW of Severo-Kuril’sk, Russia"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          154.8289,
-          48.3446,
+          154.9103,
+          48.4528,
           29
         ]
       },
@@ -1135,7 +1135,7 @@
         "mag": 5,
         "place": "Mariana Islands region",
         "time": 1790168511754,
-        "updated": 1796217116039,
+        "updated": 1796821920974,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tx38",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tx38&format=geojson",
@@ -2015,11 +2015,11 @@
         "mag": 6.8,
         "place": "The 2026 Kumamoto Region, Japan Earthquake",
         "time": 1785223634658,
-        "updated": 1796095927707,
+        "updated": 1796870443857,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tgb9",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tgb9&format=geojson",
-        "felt": 104,
+        "felt": 105,
         "cdi": 8.7,
         "mmi": 9.231,
         "alert": "red",
