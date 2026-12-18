@@ -1,12 +1,12 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797479081000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1995-01-01&endtime=2026-12-17&minmagnitude=5&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155",
+    "generated": 1797562689000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1995-01-01&endtime=2026-12-18&minmagnitude=5&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.9.0",
-    "count": 5809
+    "count": 5808
   },
   "features": [
     {
@@ -95,7 +95,7 @@
         "mag": 5,
         "place": "Mariana Islands region",
         "time": 1797124554844,
-        "updated": 1797470769306,
+        "updated": 1797557157779,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5xh&format=geojson",
@@ -333,9 +333,9 @@
       "type": "Feature",
       "properties": {
         "mag": 5.3,
-        "place": "83 km ESE of Hengchun, Taiwan",
-        "time": 1795596436394,
-        "updated": 1795597440040,
+        "place": "77 km ESE of Hengchun, Taiwan",
+        "time": 1795596436359,
+        "updated": 1797509777040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udef",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000udef&format=geojson",
@@ -350,20 +350,20 @@
         "code": "6000udef",
         "ids": ",us6000udef,",
         "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 98,
-        "dmin": 1.078,
-        "rms": 1.06,
+        "types": ",moment-tensor,origin,phase-data,",
+        "nst": 133,
+        "dmin": 1.047,
+        "rms": 0.97,
         "gap": 57,
         "magType": "mww",
         "type": "earthquake",
-        "title": "M 5.3 - 83 km ESE of Hengchun, Taiwan"
+        "title": "M 5.3 - 77 km ESE of Hengchun, Taiwan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          121.5241,
-          21.8162,
+          121.4702,
+          21.8308,
           10
         ]
       },
@@ -528,46 +528,6 @@
         ]
       },
       "id": "us7000tyhr"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 5,
-        "place": "164 km SE of Kuril’sk, Russia",
-        "time": 1794374784510,
-        "updated": 1796295329040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000txgv",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000txgv&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 385,
-        "net": "us",
-        "code": "7000txgv",
-        "ids": ",us7000txgv,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 88,
-        "dmin": 4.954,
-        "rms": 0.65,
-        "gap": 98,
-        "magType": "mww",
-        "type": "earthquake",
-        "title": "M 5.0 - 164 km SE of Kuril’sk, Russia"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          149.4757,
-          44.2773,
-          10
-        ]
-      },
-      "id": "us7000txgv"
     },
     {
       "type": "Feature",
