@@ -1,14 +1,54 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797562689000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1995-01-01&endtime=2026-12-18&minmagnitude=5&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155",
+    "generated": 1797648891000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1995-01-01&endtime=2026-12-19&minmagnitude=5&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.9.0",
-    "count": 5808
+    "count": 5809
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 7.1,
+        "place": "East of Hokkaido, Japan",
+        "time": 1797598485853,
+        "updated": 1797648595406,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u727&format=geojson",
+        "felt": 40,
+        "cdi": 6.7,
+        "mmi": 6.601,
+        "alert": "yellow",
+        "status": "reviewed",
+        "tsunami": 1,
+        "sig": 802,
+        "net": "us",
+        "code": "7000u727",
+        "ids": ",attq8rv9,us7000u727,usauto7000u727,",
+        "sources": ",at,us,usauto,",
+        "types": ",dyfi,earthquake-name,finite-fault,general-text,ground-failure,impact-link,internal-moment-tensor,losspager,moment-tensor,origin,phase-data,shakemap,",
+        "nst": 132,
+        "dmin": 3.618,
+        "rms": 0.91,
+        "gap": 36,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 7.1 - East of Hokkaido, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          147.6085,
+          44.0264,
+          79.744
+        ]
+      },
+      "id": "us7000u727"
+    },
     {
       "type": "Feature",
       "properties": {
@@ -95,7 +135,7 @@
         "mag": 5,
         "place": "Mariana Islands region",
         "time": 1797124554844,
-        "updated": 1797557157779,
+        "updated": 1797643567796,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5xh&format=geojson",
@@ -253,9 +293,9 @@
       "type": "Feature",
       "properties": {
         "mag": 5,
-        "place": "36 km WNW of Naha, Japan",
-        "time": 1795925831625,
-        "updated": 1796124110928,
+        "place": "38 km WNW of Naha, Japan",
+        "time": 1795925831948,
+        "updated": 1797637585040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue97",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ue97&format=geojson",
@@ -271,20 +311,20 @@
         "ids": ",us6000ue97,",
         "sources": ",us,",
         "types": ",dyfi,origin,phase-data,",
-        "nst": 52,
+        "nst": 75,
         "dmin": 0.967,
-        "rms": 0.85,
-        "gap": 73,
+        "rms": 0.76,
+        "gap": 59,
         "magType": "mww",
         "type": "earthquake",
-        "title": "M 5.0 - 36 km WNW of Naha, Japan"
+        "title": "M 5.0 - 38 km WNW of Naha, Japan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          127.3433,
-          26.3381,
-          38.294
+          127.332,
+          26.3555,
+          40.735
         ]
       },
       "id": "us6000ue97"
