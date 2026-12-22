@@ -1,14 +1,54 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797821727000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1995-01-01&endtime=2026-12-21&minmagnitude=5&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155",
+    "generated": 1797914408000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1995-01-01&endtime=2026-12-22&minmagnitude=5&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155",
     "title": "USGS Earthquakes",
     "status": 200,
-    "api": "2.9.0",
-    "count": 5808
+    "api": "2.8.4",
+    "count": 5809
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.1,
+        "place": "Izu Islands, Japan region",
+        "time": 1797879331717,
+        "updated": 1797880648040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7pn",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7pn&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 400,
+        "net": "us",
+        "code": "7000u7pn",
+        "ids": ",usauto7000u7pn,us7000u7pn,",
+        "sources": ",usauto,us,",
+        "types": ",internal-moment-tensor,origin,phase-data,",
+        "nst": 109,
+        "dmin": 7.261,
+        "rms": 1.43,
+        "gap": 21,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.1 - Izu Islands, Japan region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.4622,
+          29.1149,
+          54.115
+        ]
+      },
+      "id": "us7000u7pn"
+    },
     {
       "type": "Feature",
       "properties": {
@@ -135,7 +175,7 @@
         "mag": 5,
         "place": "Mariana Islands region",
         "time": 1797124554844,
-        "updated": 1797816357499,
+        "updated": 1797902877675,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5xh&format=geojson",
@@ -252,10 +292,10 @@
     {
       "type": "Feature",
       "properties": {
-        "mag": 5.1,
-        "place": "225 km E of Kuril’sk, Russia",
-        "time": 1796205701758,
-        "updated": 1796206758040,
+        "mag": 5,
+        "place": "229 km E of Kuril’sk, Russia",
+        "time": 1796205702932,
+        "updated": 1797860801040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf0v",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uf0v&format=geojson",
@@ -265,26 +305,26 @@
         "alert": null,
         "status": "reviewed",
         "tsunami": 0,
-        "sig": 400,
+        "sig": 385,
         "net": "us",
         "code": "6000uf0v",
         "ids": ",us6000uf0v,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 126,
-        "dmin": 5.784,
-        "rms": 0.8,
-        "gap": 116,
-        "magType": "mb",
+        "nst": 272,
+        "dmin": 5.789,
+        "rms": 0.58,
+        "gap": 56,
+        "magType": "mww",
         "type": "earthquake",
-        "title": "M 5.1 - 225 km E of Kuril’sk, Russia"
+        "title": "M 5.0 - 229 km E of Kuril’sk, Russia"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          150.7488,
-          45.3331,
-          35
+          150.7901,
+          45.4046,
+          43.124
         ]
       },
       "id": "us6000uf0v"
@@ -1255,7 +1295,7 @@
         "mag": 5.5,
         "place": "75 km S of Yonakuni, Japan",
         "time": 1790744425051,
-        "updated": 1792480006529,
+        "updated": 1797865667040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tyhk",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tyhk&format=geojson",
