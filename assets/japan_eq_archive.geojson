@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1798689935000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1995-01-01&endtime=2026-12-31&minmagnitude=5&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155",
+    "generated": 1798777440000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1995-01-01&endtime=2027-01-01&minmagnitude=5&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.9.0",
@@ -135,17 +135,17 @@
         "mag": 7.1,
         "place": "East of Hokkaido, Japan",
         "time": 1797598485853,
-        "updated": 1798622048012,
+        "updated": 1798701729632,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u727&format=geojson",
-        "felt": 55,
+        "felt": 57,
         "cdi": 6.7,
         "mmi": 6.606,
         "alert": "yellow",
         "status": "reviewed",
         "tsunami": 1,
-        "sig": 812,
+        "sig": 814,
         "net": "us",
         "code": "7000u727",
         "ids": ",attq8rv9,us7000u727,usauto7000u727,",
@@ -255,7 +255,7 @@
         "mag": 5,
         "place": "Mariana Islands region",
         "time": 1797124554844,
-        "updated": 1798507566480,
+        "updated": 1798766765329,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5xh&format=geojson",
@@ -293,9 +293,9 @@
       "type": "Feature",
       "properties": {
         "mag": 5,
-        "place": "104 km E of Tomioka, Japan",
-        "time": 1797004409259,
-        "updated": 1797007327040,
+        "place": "103 km E of Tomioka, Japan",
+        "time": 1797004411139,
+        "updated": 1798754940040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ly",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5ly&format=geojson",
@@ -311,20 +311,20 @@
         "ids": ",us7000u5ly,",
         "sources": ",us,",
         "types": ",moment-tensor,origin,phase-data,",
-        "nst": 80,
-        "dmin": 3.262,
-        "rms": 0.59,
+        "nst": 76,
+        "dmin": 3.288,
+        "rms": 0.54,
         "gap": 89,
         "magType": "mww",
         "type": "earthquake",
-        "title": "M 5.0 - 104 km E of Tomioka, Japan"
+        "title": "M 5.0 - 103 km E of Tomioka, Japan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          142.1856,
-          37.2411,
-          29.626
+          142.1886,
+          37.3512,
+          41.74
         ]
       },
       "id": "us7000u5ly"
